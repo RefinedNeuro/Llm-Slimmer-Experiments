@@ -1,0 +1,7 @@
+torch>=2.1
+transformers>=4.45
+accelerate>=0.30
+safetensors>=0.4
+tqdm
+rouge-score
+numpy

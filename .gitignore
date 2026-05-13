@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local editor / agent state
+.claude/
+.idea/
+.vscode/
+
+# Generated model artifacts and experiment outputs
+llm-slim/runs/*
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Local acceleration/tooling caches
+*unsloth_compiled_cache*

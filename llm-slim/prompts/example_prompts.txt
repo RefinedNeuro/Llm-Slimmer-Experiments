@@ -1,0 +1,193 @@
+Write a Python function that reverses a linked list iteratively.
+Explain the difference between a stack and a queue with code examples.
+How do I implement binary search in JavaScript?
+Write a Rust function that checks if a string is a palindrome.
+What is the time complexity of mergesort and why?
+Implement a hash map from scratch in Python without using dict.
+How do I handle concurrent requests in Go using goroutines?
+Write a SQL query to find the second highest salary in an employees table.
+Explain how garbage collection works in Java.
+Write a TypeScript generic function that filters an array by type.
+How do I set up a basic REST API using FastAPI in Python?
+Implement the observer pattern in C++.
+Write a bash script that finds all files larger than 100MB in a directory tree.
+Explain the difference between processes and threads with examples.
+How do I implement a trie data structure in Python?
+Write a React component that implements infinite scroll.
+Explain what a closure is in JavaScript with three practical examples.
+How do I optimize a slow PostgreSQL query that joins five tables?
+Write a Python decorator that retries a function up to 3 times on failure.
+Implement a LRU cache from scratch in any language.
+How do I handle memory leaks in a Node.js application?
+Write a function that finds all permutations of a string.
+Explain the CAP theorem and its implications for database design.
+How do I implement JWT authentication in a Flask application?
+Write a C program that detects a cycle in a linked list.
+Explain the difference between TCP and UDP with code examples.
+How do I create a custom iterator in Python?
+Write a function that serializes and deserializes a binary tree.
+Explain how virtual memory works at the OS level.
+How do I implement a rate limiter using the token bucket algorithm?
+Write a Go function that implements a worker pool pattern.
+Explain the difference between optimistic and pessimistic locking.
+How do I implement depth-first search on a graph in Python?
+Write a TypeScript function that deep clones an object handling circular references.
+Explain how HTTPS and TLS handshake work.
+How do I implement a bloom filter in Python?
+Write a SQL query using window functions to calculate running totals.
+Explain the difference between monolithic and microservices architectures.
+How do I set up CI/CD pipeline using GitHub Actions for a Python project?
+Write a function that solves the N-Queens problem using backtracking.
+Explain how Docker containers differ from virtual machines.
+How do I implement WebSocket communication in Python?
+Write a Rust program that reads a CSV file and calculates column averages.
+Explain the SOLID principles with code examples for each.
+How do I handle database migrations in a Django project?
+Write a function that implements Dijkstra's shortest path algorithm.
+Explain the event loop in Node.js and how it handles async operations.
+How do I implement a pub/sub messaging system in Python?
+Write a React hook that debounces user input.
+Explain the difference between horizontal and vertical scaling.
+How do I implement a skip list data structure?
+Write a Python function that parses and evaluates mathematical expressions.
+Explain how indexes work in databases and when to use them.
+How do I implement a circuit breaker pattern in a microservice?
+Write a function that finds the longest common subsequence of two strings.
+Explain the difference between REST and GraphQL APIs.
+How do I containerize a multi-service application with Docker Compose?
+Write a Python script that implements a simple HTTP server from scratch using sockets.
+Explain how consistent hashing works in distributed systems.
+How do I implement a priority queue using a binary heap?
+Write a bash script that monitors CPU and memory usage and sends alerts.
+Explain the difference between SQL and NoSQL databases with use cases.
+How do I implement connection pooling for a database in Python?
+Write a function that converts a number to its Roman numeral representation.
+Explain how Kubernetes pods and services work.
+How do I implement a simple garbage collector in C?
+Write a Python function that generates all valid combinations of parentheses.
+Explain the difference between mutex and semaphore with code examples.
+How do I set up load balancing with nginx for a web application?
+Write a function that implements the A* pathfinding algorithm.
+Explain how gRPC differs from REST and when to use each.
+How do I implement a distributed lock using Redis?
+Write a TypeScript function that validates a JSON schema.
+Explain the difference between compile-time and runtime polymorphism.
+How do I implement server-sent events in a web application?
+Write a Python function that finds all bridges in an undirected graph.
+Explain how B-trees work and why databases use them.
+How do I profile and optimize a Python application for performance?
+Write a function that implements topological sort on a directed acyclic graph.
+Explain the difference between strong and eventual consistency.
+How do I implement a command pattern in Python?
+Write a Go program that implements a concurrent web scraper.
+Explain how copy-on-write works in operating systems.
+How do I implement full-text search without using Elasticsearch?
+Write a Python function that solves a Sudoku puzzle using constraint propagation.
+Explain the difference between symmetric and asymmetric encryption with code.
+How do I implement a simple key-value store with persistence in Python?
+Write a function that detects if a binary tree is balanced.
+Explain how DNS resolution works step by step.
+How do I implement a retry mechanism with exponential backoff?
+Write a Rust function that safely handles concurrent access to shared state.
+Explain the difference between abstract classes and interfaces.
+How do I implement a simple load balancer in Python?
+Write a function that finds the median of two sorted arrays in O(log n).
+Explain how write-ahead logging works in databases.
+How do I implement a state machine in TypeScript?
+Write a Python script that monitors a directory for file changes.
+Explain the difference between BFS and DFS and when to use each.
+How do I implement CORS handling in a Go HTTP server?
+Write a function that implements the Knuth-Morris-Pratt string matching algorithm.
+Explain how container orchestration works in Kubernetes.
+How do I implement a simple compiler for arithmetic expressions?
+Write a Python function that implements the union-find data structure.
+Explain the difference between blocking and non-blocking I/O.
+How do I implement database sharding and what are the trade-offs?
+Write a function that finds all strongly connected components in a graph.
+Explain how CPU caching and cache invalidation work.
+How do I implement a custom memory allocator in C?
+Write a Python function that implements the Rabin-Karp string search algorithm.
+Explain the difference between eager and lazy evaluation with examples.
+How do I implement an event sourcing pattern?
+Write a function that solves the knapsack problem using dynamic programming.
+Explain how system calls work at the kernel level.
+How do I implement a simple regex engine from scratch?
+Write a TypeScript decorator that logs method execution time.
+Explain the difference between concurrency and parallelism with code.
+How do I implement a simple message queue in Python?
+Write a function that finds the longest increasing subsequence.
+Explain how log-structured merge trees work in databases.
+How do I implement a producer-consumer pattern in Java?
+Write a Python function that generates a maze using recursive backtracking.
+Explain the difference between static and dynamic linking.
+How do I implement graceful shutdown in a Go HTTP server?
+Write a function that implements matrix multiplication optimized for cache locality.
+Explain how content delivery networks work.
+How do I implement a simple version control system in Python?
+Write a function that converts an infix expression to postfix notation.
+Explain the difference between forward proxy and reverse proxy.
+How do I implement a red-black tree in Python?
+Write a Python script that implements a basic REPL for a custom language.
+Explain how memory-mapped files work and when to use them.
+How do I implement a simple search engine with inverted index?
+Write a function that finds the shortest path in a weighted graph with negative edges.
+Explain the difference between preemptive and cooperative multitasking.
+How do I implement a connection pool in Go?
+Write a Python function that implements consistent hashing.
+Explain how Linux file permissions and ACLs work.
+How do I implement a simple object-relational mapper from scratch?
+Write a function that implements a ring buffer data structure.
+Explain the difference between OLTP and OLAP databases.
+How do I implement API versioning in a REST service?
+Write a Python script that implements a basic web crawler with robots.txt support.
+Explain how TCP congestion control algorithms work.
+How do I implement a simple task scheduler with priority in Python?
+Write a function that implements Huffman encoding for text compression.
+Explain the difference between service mesh and API gateway.
+How do I implement a write-ahead log for crash recovery?
+Write a Python function that implements the Floyd-Warshall algorithm.
+Explain how browser rendering engines parse and display HTML.
+How do I implement feature flags in a production system?
+Write a function that implements a segment tree for range queries.
+Explain the difference between OAuth 2.0 authorization code and implicit flow.
+How do I implement a simple database query optimizer?
+Write a Python script that implements a basic Git-like content-addressable store.
+Explain how page tables and TLB work in virtual memory systems.
+How do I implement a Raft consensus algorithm?
+Write a function that solves the traveling salesman problem using branch and bound.
+Explain the difference between materialized and regular views in SQL.
+How do I implement zero-downtime deployments?
+Write a Python function that implements an AVL tree with self-balancing.
+Explain how file systems handle fragmentation.
+How do I implement request tracing across microservices?
+Write a function that implements the Boyer-Moore string search algorithm.
+Explain the difference between shared-nothing and shared-disk architectures.
+How do I implement a simple bytecode interpreter in Python?
+Write a Python script that implements a basic packet sniffer using raw sockets.
+Explain how columnar storage differs from row-based storage.
+How do I implement a blue-green deployment strategy?
+Write a function that implements a Fenwick tree for prefix sums.
+Explain the difference between synchronous and asynchronous replication.
+How do I implement a simple garbage collector using mark and sweep?
+Write a Python function that generates a fractal pattern using recursion.
+Explain how SSL certificate chains and certificate authorities work.
+How do I implement a caching layer with cache invalidation strategies?
+Write a function that implements the Bellman-Ford shortest path algorithm.
+Explain the difference between edge computing and cloud computing.
+How do I implement a simple dependency injection container?
+Write a Python script that implements a basic SMTP client from scratch.
+Explain how kernel space differs from user space in operating systems.
+How do I implement a custom serialization format in Python?
+Write a function that implements a concurrent hash map in Go.
+Explain the difference between soft delete and hard delete in databases.
+How do I implement a simple neural network from scratch without any framework?
+Write a Python function that implements Prim's minimum spanning tree algorithm.
+Explain how WebAssembly works and how it interfaces with JavaScript.
+How do I implement a basic SQL parser in Python?
+Write a function that implements a least frequently used cache.
+Explain the difference between polling, long-polling, and WebSockets.
+How do I implement a simple container runtime in Go?
+Write a Python script that benchmarks different sorting algorithms.
+Explain how LSM trees handle compaction in databases like RocksDB.
+How do I implement a distributed counter with CRDTs?
+Write a function that implements reservoir sampling for streaming data.
